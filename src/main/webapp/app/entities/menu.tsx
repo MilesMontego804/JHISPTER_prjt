@@ -7,6 +7,15 @@ const EntitiesMenu = () => {
   return (
     <>
       {/* prettier-ignore */}
+      <MenuItem icon="asterisk" to="/organisateur">
+        <Translate contentKey="global.menu.entities.organisateur" />
+      </MenuItem>
+      <MenuItem icon="asterisk" to="/sondage">
+        <Translate contentKey="global.menu.entities.sondage" />
+      </MenuItem>
+      <MenuItem icon="asterisk" to="/option">
+        <Translate contentKey="global.menu.entities.option" />
+      </MenuItem>
       {/* jhipster-needle-add-entity-to-menu - JHipster will add entities to the menu here */}
     </>
   );

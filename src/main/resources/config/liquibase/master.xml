@@ -19,7 +19,12 @@
     <property name="timeType" value="time(6)" dbms="mysql"/>
 
     <include file="config/liquibase/changelog/00000000000000_initial_schema.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260328115659_added_entity_Organisateur.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260328115700_added_entity_Sondage.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260328115701_added_entity_Option.xml" relativeToChangelogFile="false"/>
     <!-- jhipster-needle-liquibase-add-changelog - JHipster will add liquibase changelogs here -->
+    <include file="config/liquibase/changelog/20260328115700_added_entity_constraints_Sondage.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260328115701_added_entity_constraints_Option.xml" relativeToChangelogFile="false"/>
     <!-- jhipster-needle-liquibase-add-constraints-changelog - JHipster will add liquibase constraints changelogs here -->
     <!-- jhipster-needle-liquibase-add-incremental-changelog - JHipster will add incremental liquibase changelogs here -->
 </databaseChangeLog>

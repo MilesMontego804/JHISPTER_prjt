@@ -1,0 +1,24 @@
+
+
+entity Organisateur {
+email String required
+}
+
+entity Sondage {
+	nom String required
+    description String
+    dateCreation Instant
+}
+
+entity Option {
+libelle String required
+compteur Integer 
+}
+
+relationship OneToMany{
+Organisateur to Sondage{organisateur}
+Sondage to Option{sondage}
+}
+
+service all with serviceImpl
+

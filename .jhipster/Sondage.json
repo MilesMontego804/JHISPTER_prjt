@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "changelogDate": "20260328115700"
+  },
+  "applications": ["*"],
+  "fields": [
+    {
+      "fieldName": "nom",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "description",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "dateCreation",
+      "fieldType": "Instant"
+    }
+  ],
+  "name": "Sondage",
+  "relationships": [
+    {
+      "otherEntityName": "option",
+      "otherEntityRelationshipName": "sondage",
+      "relationshipName": "option",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-many"
+    },
+    {
+      "otherEntityName": "organisateur",
+      "relationshipName": "organisateur",
+      "relationshipSide": "right",
+      "relationshipType": "many-to-one"
+    }
+  ],
+  "searchEngine": "no",
+  "service": "serviceImpl"
+}
