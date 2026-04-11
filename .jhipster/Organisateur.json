@@ -1,0 +1,25 @@
+{
+  "annotations": {
+    "changelogDate": "20260328115659"
+  },
+  "applications": ["*"],
+  "fields": [
+    {
+      "fieldName": "email",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    }
+  ],
+  "name": "Organisateur",
+  "relationships": [
+    {
+      "otherEntityName": "sondage",
+      "otherEntityRelationshipName": "organisateur",
+      "relationshipName": "sondage",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-many"
+    }
+  ],
+  "searchEngine": "no",
+  "service": "serviceImpl"
+}

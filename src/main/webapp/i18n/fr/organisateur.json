@@ -1,0 +1,25 @@
+{
+  "sondageApp": {
+    "organisateur": {
+      "home": {
+        "title": "Organisateurs",
+        "refreshListLabel": "Actualiser la liste",
+        "createLabel": "Créer un nouveau Organisateur",
+        "createOrEditLabel": "Créer ou éditer un Organisateur",
+        "notFound": "Aucun Organisateur trouvé"
+      },
+      "created": "Un nouveau Organisateur a été créé avec l'identifiant {{ param }}",
+      "updated": "Le Organisateur avec l'identifiant {{ param }} a été mis à jour",
+      "deleted": "Le Organisateur avec l'identifiant {{ param }} a été supprimé",
+      "delete": {
+        "question": "Êtes-vous certain de vouloir supprimer le Organisateur {{ id }} ?"
+      },
+      "detail": {
+        "title": "Organisateur"
+      },
+      "id": "ID",
+      "email": "Email",
+      "sondage": "Sondage"
+    }
+  }
+}

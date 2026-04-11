@@ -1,0 +1,29 @@
+{
+  "annotations": {
+    "changelogDate": "20260328115701"
+  },
+  "applications": ["*"],
+  "entityTableName": "jhi_option",
+  "fields": [
+    {
+      "fieldName": "libelle",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "compteur",
+      "fieldType": "Integer"
+    }
+  ],
+  "name": "Option",
+  "relationships": [
+    {
+      "otherEntityName": "sondage",
+      "relationshipName": "sondage",
+      "relationshipSide": "right",
+      "relationshipType": "many-to-one"
+    }
+  ],
+  "searchEngine": "no",
+  "service": "serviceImpl"
+}
